@@ -1,0 +1,38 @@
+{
+  "mcpServers": {
+    "whatsapp": {
+      "command": "/Users/xxxx/.local/bin/uv", // Run `which uv` and place the output here
+      "args": [
+        "--directory",
+        "/Users/xxxx/xxx/github/lharries/whatsapp-mcp/whatsapp-mcp-server", // cd into the repo, run `pwd` and enter the output here + "/whatsapp-mcp-server"
+        "run",
+        "main.py"
+      ]
+    }, 
+     "ElevenLabs": {
+      "command": "/Users/xxxx/.local/bin/uvx",
+      "args": ["elevenlabs-mcp"],
+      "env": {
+        "ELEVENLABS_API_KEY": "sk_xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx" // Replace with your Eleven
+      }
+    },
+    "coingecko_api_remote": {
+      "command": "npx",
+      "args": [
+        "mcp-remote",
+        "https://mcp.api.coingecko.com/sse"
+      ]
+    },
+    "coingecko_api_local": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@coingecko/coingecko-mcp"
+      ],
+      "env": {
+        "COINGECKO_PRO_API_KEY": "CG-wpxxxxxxxxxxxxx",
+        "COINGECKO_ENVIRONMENT": "pro"
+      }
+    }
+  }
+}
